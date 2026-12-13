@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rawiya"
+version = "1.0.0"
+description = "Terminal TLS chat over TCP with asyncio (LAB NOTEBOOK TCP Chat lab)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary - LAB NOTEBOOK coursework" }
+dependencies = []
+
+[project.scripts]
+rawiya-server = "rawiya.server:main"
+rawiya-client = "rawiya.client:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "slow: tests that take several seconds (subprocess, timeouts)",
+]

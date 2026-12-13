@@ -1,0 +1,11 @@
+# full suite as an unprivileged user (uid 996), PYTHONPATH=src, 2026-12-12
+........................................................................ [ 35%]
+........................................................................ [ 70%]
+...........................................................              [100%]
+=============================== warnings summary ===============================
+tests/integration/test_tls.py::test_tls11_client_is_refused
+  <tree>/tests/integration/test_tls.py:92: DeprecationWarning: ssl.TLSVersion.TLSv1_1 is deprecated
+    ctx.maximum_version = ssl.TLSVersion.TLSv1_1
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+203 passed, 1 warning in 22.83s

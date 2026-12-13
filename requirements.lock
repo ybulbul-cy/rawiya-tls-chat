@@ -1,0 +1,5 @@
+# Runtime lock for rawiya 1.0.0.
+# rawiya has no third-party runtime dependencies (Python >= 3.11 standard library only:
+# asyncio, ssl, json, argparse). There is nothing to pin here; this file exists so the
+# release states that explicitly. Test tools are pinned in requirements-dev.txt.
+# Build backend (pyproject.toml): setuptools==80.9.0

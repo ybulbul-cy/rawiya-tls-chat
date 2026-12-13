@@ -1,0 +1,231 @@
+........................................................................ [ 35%]
+........................................................................ [ 70%]
+...........................................................              [100%]
+=============================== warnings summary ===============================
+tests/integration/test_tls.py::test_tls11_client_is_refused
+  <tree>/tests/integration/test_tls.py:92: DeprecationWarning: ssl.TLSVersion.TLSv1_1 is deprecated
+    ctx.maximum_version = ssl.TLSVersion.TLSv1_1
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                     Stmts   Miss  Cover   Missing
+------------------------------------------------------
+src/rawiya/__init__.py       1      0   100%
+src/rawiya/__main__.py       3      3     0%   1-4
+src/rawiya/client.py       306     72    76%   175-180, 184, 189, 222-223, 237-238, 240-241, 243-245, 259-261, 269-270, 307-311, 334, 338-339, 348-358, 362-363, 367-381, 396-411, 415
+src/rawiya/config.py       124      3    98%   58, 74, 183
+src/rawiya/logging.py       27      0   100%
+src/rawiya/protocol.py     263      6    98%   267, 330, 332, 336, 344, 347
+src/rawiya/room.py          50      0   100%
+src/rawiya/server.py       133     34    74%   80-81, 137-160, 164-184, 190
+src/rawiya/session.py      265     17    94%   129, 135-136, 154, 164-165, 188-189, 191, 204, 219, 230-231, 233-234, 261, 302
+------------------------------------------------------
+TOTAL                     1172    135    88%
+=========================== short test summary info ============================
+PASSED tests/integration/test_chat_flow.py::test_tc01_three_clients_arabic_message_and_ack
+PASSED tests/integration/test_chat_flow.py::test_welcome_fields_and_unique_session_ids
+PASSED tests/integration/test_chat_flow.py::test_fr05_same_order_for_all_with_concurrent_senders
+PASSED tests/integration/test_chat_flow.py::test_tc04_duplicate_nickname_any_case_then_retry
+PASSED tests/integration/test_chat_flow.py::test_reserved_and_invalid_nicknames_refused
+PASSED tests/integration/test_chat_flow.py::test_tc05_chat_before_hello_and_spoofed_sender
+PASSED tests/integration/test_chat_flow.py::test_duplicate_hello_refused
+PASSED tests/integration/test_chat_flow.py::test_tc06_resent_message_id_is_acked_not_rebroadcast
+PASSED tests/integration/test_chat_flow.py::test_fr08_fr09_users_join_leave_once_and_no_history
+PASSED tests/integration/test_chat_flow.py::test_quit_is_graceful_and_announced
+PASSED tests/integration/test_chat_flow.py::test_tc03_bad_frames_are_fatal_and_close[\x00\x00\x00\x00-INVALID_FRAME]
+PASSED tests/integration/test_chat_flow.py::test_tc03_bad_frames_are_fatal_and_close[\x00\x00 \x01xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-INVALID_FRAME]
+PASSED tests/integration/test_chat_flow.py::test_tc03_bad_frames_are_fatal_and_close[\x00\x00\x00\x07[1,2,3]-INVALID_FRAME]
+PASSED tests/integration/test_chat_flow.py::test_tc03_bad_frames_are_fatal_and_close[\x00\x00\x00\x04\xff\xfe\xfd\xfc-INVALID_FRAME]
+PASSED tests/integration/test_chat_flow.py::test_tc03_bad_frames_are_fatal_and_close[\x00\x00\x00\x1b{"v":2,"type":"HELLO","x":1-INVALID_FRAME]
+PASSED tests/integration/test_chat_flow.py::test_tc03_bad_frames_are_fatal_and_close[\x00\x00\x00,{"v":2,"type":"HELLO","nickname":"nadia_k7"}-PROTOCOL_VERSION]
+PASSED tests/integration/test_chat_flow.py::test_text_limit_errors_are_not_fatal
+PASSED tests/integration/test_chat_flow.py::test_eof_inside_frame_closes_session
+PASSED tests/integration/test_chat_flow.py::test_fr11_flood_is_limited_without_hurting_others
+PASSED tests/integration/test_chat_flow.py::test_repeated_invalid_messages_become_fatal
+PASSED tests/integration/test_chat_flow.py::test_tc08_slow_reader_is_cut_only_itself
+PASSED tests/integration/test_chat_flow.py::test_tc10_heartbeat_timeout_disconnects_silent_client
+PASSED tests/integration/test_chat_flow.py::test_client_ping_gets_pong
+PASSED tests/integration/test_chat_flow.py::test_hello_timeout
+PASSED tests/integration/test_chat_flow.py::test_slowloris_partial_frame_times_out
+PASSED tests/integration/test_chat_flow.py::test_connection_limit_server_busy
+PASSED tests/integration/test_chat_flow.py::test_fr16_logs_have_events_but_no_text_or_keys
+PASSED tests/integration/test_chat_flow.py::test_tc12_shutdown_closes_everything
+PASSED tests/integration/test_chat_flow.py::test_nfr03_100_reconnects_leak_nothing
+PASSED tests/integration/test_chat_flow.py::test_plaintext_lesson_mode_on_loopback
+PASSED tests/integration/test_cli_process.py::test_fr01_server_starts_prints_address_and_stops_on_sigint
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args0-between 1024 and 65535]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args1-between 1024 and 65535]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args2-every interface]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args3-allow-lan]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args4---cert]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args5-loopback]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args6-max_connections]
+PASSED tests/integration/test_cli_process.py::test_fr01_bad_server_config_is_refused_cleanly[args7-1..50]
+PASSED tests/integration/test_cli_process.py::test_fr01_loose_key_permissions_refused
+PASSED tests/integration/test_cli_process.py::test_fr01_port_in_use_is_reported
+PASSED tests/integration/test_cli_process.py::test_fr14_three_client_journey_and_commands
+PASSED tests/integration/test_cli_process.py::test_nick_in_use_exit_code
+PASSED tests/integration/test_cli_process.py::test_client_connection_errors_have_no_traceback
+PASSED tests/integration/test_cli_process.py::test_tc09_killed_client_leaves_and_is_cleaned_up
+PASSED tests/integration/test_cli_process.py::test_tc12_signal_shuts_down_with_clients_connected[2]
+PASSED tests/integration/test_cli_process.py::test_tc12_signal_shuts_down_with_clients_connected[15]
+PASSED tests/integration/test_cli_process.py::test_tc11_escape_sequences_from_the_other_side_are_never_executed
+PASSED tests/integration/test_cli_process.py::test_nfr05_arabic_through_a_real_terminal
+PASSED tests/integration/test_cli_process.py::test_insecure_local_mode_warns_on_both_sides
+PASSED tests/integration/test_client_inprocess.py::test_client_session_commands_ack_and_eof
+PASSED tests/integration/test_client_inprocess.py::test_client_quit_command_and_server_shutdown
+PASSED tests/integration/test_client_inprocess.py::test_client_answers_server_ping
+PASSED tests/integration/test_client_inprocess.py::test_client_heartbeat_detects_dead_server
+PASSED tests/integration/test_client_inprocess.py::test_client_refused_and_bad_server_data
+PASSED tests/integration/test_client_inprocess.py::test_unconfirmed_messages_are_reported_not_resent
+PASSED tests/integration/test_tls.py::test_trusted_ca_and_hostname_connects_with_tls12_or_newer
+PASSED tests/integration/test_tls.py::test_untrusted_ca_is_rejected
+PASSED tests/integration/test_tls.py::test_hostname_mismatch_is_rejected
+PASSED tests/integration/test_tls.py::test_ip_name_not_in_certificate_is_rejected
+PASSED tests/integration/test_tls.py::test_system_trust_store_is_not_used
+PASSED tests/integration/test_tls.py::test_server_context_floor_is_tls12
+PASSED tests/integration/test_tls.py::test_tls11_client_is_refused
+PASSED tests/integration/test_tls.py::test_plaintext_client_gets_nothing_from_tls_server
+PASSED tests/integration/test_tls.py::test_tls_client_cannot_talk_to_plaintext_server
+PASSED tests/unit/test_client_logging.py::test_safe_display[\x1b[31mred\x1b[0m-\\x1b[31mred\\x1b[0m]
+PASSED tests/unit/test_client_logging.py::test_safe_display[\x1b]0;owned\x07-\\x1b]0;owned\\x07]
+PASSED tests/unit/test_client_logging.py::test_safe_display[a\nb\rc-a\\x0ab\\x0dc]
+PASSED tests/unit/test_client_logging.py::test_safe_display[bs\x08\x08-bs\\x08\\x08]
+PASSED tests/unit/test_client_logging.py::test_safe_display[c1\x9b2J-c1\\x9b2J]
+PASSED tests/unit/test_client_logging.py::test_safe_display[x\u202eevil-x\\u202eevil]
+PASSED tests/unit/test_client_logging.py::test_safe_display[ls\u2028x-ls\\u2028x]
+PASSED tests/unit/test_client_logging.py::test_safe_display[\u0645\u0631\u062d\u0628\u0627 \u0628\u0627\u0644\u0639\u0627\u0644\u0645-\u0645\u0631\u062d\u0628\u0627 \u0628\u0627\u0644\u0639\u0627\u0644\u0645]
+PASSED tests/unit/test_client_logging.py::test_safe_display[plain text-plain text]
+PASSED tests/unit/test_client_logging.py::test_safe_display_limit
+PASSED tests/unit/test_client_logging.py::test_parse_input_line
+PASSED tests/unit/test_client_logging.py::test_format_event_lines
+PASSED tests/unit/test_client_logging.py::test_clock_uses_local_zone
+PASSED tests/unit/test_client_logging.py::test_event_log_is_json_and_refuses_content_fields
+PASSED tests/unit/test_client_logging.py::test_event_log_survives_closed_stream
+PASSED tests/unit/test_config.py::test_ports_ok[1024-1024]
+PASSED tests/unit/test_config.py::test_ports_ok[65535-65535]
+PASSED tests/unit/test_config.py::test_ports_ok[auto-0]
+PASSED tests/unit/test_config.py::test_ports_ok[ AUTO -0]
+PASSED tests/unit/test_config.py::test_ports_ok[40123-40123]
+PASSED tests/unit/test_config.py::test_ports_refused[1023]
+PASSED tests/unit/test_config.py::test_ports_refused[80]
+PASSED tests/unit/test_config.py::test_ports_refused[65536]
+PASSED tests/unit/test_config.py::test_ports_refused[0]
+PASSED tests/unit/test_config.py::test_ports_refused[-1]
+PASSED tests/unit/test_config.py::test_ports_refused[abc]
+PASSED tests/unit/test_config.py::test_ports_refused[]
+PASSED tests/unit/test_config.py::test_ports_refused[8e3]
+PASSED tests/unit/test_config.py::test_ports_refused[70000]
+PASSED tests/unit/test_config.py::test_auto_port_only_for_server
+PASSED tests/unit/test_config.py::test_server_tls_ok
+PASSED tests/unit/test_config.py::test_wildcard_and_names_refused[0.0.0.0]
+PASSED tests/unit/test_config.py::test_wildcard_and_names_refused[::]
+PASSED tests/unit/test_config.py::test_wildcard_and_names_refused[example.org]
+PASSED tests/unit/test_config.py::test_wildcard_and_names_refused[]
+PASSED tests/unit/test_config.py::test_lan_needs_flag_and_private_address
+PASSED tests/unit/test_config.py::test_tls_files_required
+PASSED tests/unit/test_config.py::test_world_readable_key_refused
+PASSED tests/unit/test_config.py::test_insecure_local_rules
+PASSED tests/unit/test_config.py::test_bad_limits[output_queue-65]
+PASSED tests/unit/test_config.py::test_bad_limits[output_queue-0]
+PASSED tests/unit/test_config.py::test_bad_limits[max_frame-9000]
+PASSED tests/unit/test_config.py::test_bad_limits[chat_rate_per_s-0]
+PASSED tests/unit/test_config.py::test_bad_limits[max_connections-0]
+PASSED tests/unit/test_config.py::test_bad_limits[max_connections-51]
+PASSED tests/unit/test_config.py::test_bad_limits[write_timeout-0]
+PASSED tests/unit/test_config.py::test_bad_limits[dedup_window-0]
+PASSED tests/unit/test_config.py::test_bad_limits[pong_timeout--1]
+PASSED tests/unit/test_config.py::test_bad_log_level
+PASSED tests/unit/test_config.py::test_client_config
+PASSED tests/unit/test_config.py::test_loopback_detection
+PASSED tests/unit/test_protocol.py::test_encode_decode_roundtrip_arabic
+PASSED tests/unit/test_protocol.py::test_header_split_byte_by_byte
+PASSED tests/unit/test_protocol.py::test_header_and_payload_in_separate_chunks
+PASSED tests/unit/test_protocol.py::test_coalesced_frames_in_one_chunk
+PASSED tests/unit/test_protocol.py::test_bad_length_rejected_from_header_alone[0]
+PASSED tests/unit/test_protocol.py::test_bad_length_rejected_from_header_alone[8193]
+PASSED tests/unit/test_protocol.py::test_bad_length_rejected_from_header_alone[4294967295]
+PASSED tests/unit/test_protocol.py::test_max_length_payload_accepted
+PASSED tests/unit/test_protocol.py::test_encode_refuses_oversized_message
+PASSED tests/unit/test_protocol.py::test_read_frame_clean_eof_returns_none
+PASSED tests/unit/test_protocol.py::test_read_frame_eof_inside_frame_is_error
+PASSED tests/unit/test_protocol.py::test_read_frame_eof_inside_header_is_error
+PASSED tests/unit/test_protocol.py::test_read_frame_stalled_frame_times_out
+PASSED tests/unit/test_protocol.py::test_read_frame_two_frames_in_order
+PASSED tests/unit/test_protocol.py::test_read_frame_rejects_oversized_length
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[\xff\xfe{}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[\xc3(-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[[1,2,3]-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors["text"-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{not json-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":1,"type":"QUIT","v":1}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":NaN,"type":"QUIT"}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":1,"type":"PING","nonce":Infinity}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":1,"type":"CHAT","text":"\ud800","client_msg_id":"x"}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"type":"QUIT"}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":1}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":1,"type":5}-INVALID_FRAME]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":2,"type":"QUIT"}-PROTOCOL_VERSION]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":true,"type":"QUIT"}-PROTOCOL_VERSION]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":1.0,"type":"QUIT"}-PROTOCOL_VERSION]
+PASSED tests/unit/test_protocol.py::test_parse_payload_fatal_errors[{"v":"1","type":"QUIT"}-PROTOCOL_VERSION]
+PASSED tests/unit/test_protocol.py::test_parse_payload_deep_nesting_is_rejected_not_crash
+PASSED tests/unit/test_protocol.py::test_parse_payload_ok
+PASSED tests/unit/test_protocol.py::test_unknown_type_is_invalid_message
+PASSED tests/unit/test_protocol.py::test_server_types_from_client_are_refused
+PASSED tests/unit/test_protocol.py::test_sender_field_on_chat_is_refused
+PASSED tests/unit/test_protocol.py::test_missing_field_refused
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[ab]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[aaaaaaaaaaaaaaaaaaaaaaaaa]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[nadia-k7]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[\u0646\u0627\u062f\u064a\u0629]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[na dia]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[7]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[None]
+PASSED tests/unit/test_protocol.py::test_bad_nicknames[nadia\x00]
+PASSED tests/unit/test_protocol.py::test_good_nicknames[abc]
+PASSED tests/unit/test_protocol.py::test_good_nicknames[aaaaaaaaaaaaaaaaaaaaaaaa]
+PASSED tests/unit/test_protocol.py::test_good_nicknames[Nadia_K7]
+PASSED tests/unit/test_protocol.py::test_good_nicknames[___]
+PASSED tests/unit/test_protocol.py::test_good_nicknames[x9_Y]
+PASSED tests/unit/test_protocol.py::test_reserved_nickname_is_case_insensitive
+PASSED tests/unit/test_protocol.py::test_text_limits
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[line1\nline2]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[\x1b[31mred]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[bell\x07]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[tab\there]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[x\x7f]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[c1\x9b31m]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[rtl\u202eevil]
+PASSED tests/unit/test_protocol.py::test_text_with_controls_or_bidi_overrides_refused[iso\u2066x]
+PASSED tests/unit/test_protocol.py::test_arabic_with_normal_marks_accepted
+PASSED tests/unit/test_protocol.py::test_bad_message_ids[not-a-uuid]
+PASSED tests/unit/test_protocol.py::test_bad_message_ids[]
+PASSED tests/unit/test_protocol.py::test_bad_message_ids[12]
+PASSED tests/unit/test_protocol.py::test_bad_message_ids[000000000000000000000000000000000000]
+PASSED tests/unit/test_protocol.py::test_bad_message_ids[{12345678-1234-1234-1234-123456789012}]
+PASSED tests/unit/test_protocol.py::test_uuid_is_normalised
+PASSED tests/unit/test_protocol.py::test_bad_request_ids_and_nonces[obj0]
+PASSED tests/unit/test_protocol.py::test_bad_request_ids_and_nonces[obj1]
+PASSED tests/unit/test_protocol.py::test_bad_request_ids_and_nonces[obj2]
+PASSED tests/unit/test_protocol.py::test_bad_request_ids_and_nonces[obj3]
+PASSED tests/unit/test_protocol.py::test_good_misc_messages
+PASSED tests/unit/test_protocol.py::test_server_message_validation
+PASSED tests/unit/test_protocol.py::test_utc_timestamps_are_iso_8601_utc
+PASSED tests/unit/test_protocol.py::test_error_codes_are_the_stable_set
+PASSED tests/unit/test_room_session.py::test_claim_is_case_insensitive_and_release_frees_name
+PASSED tests/unit/test_room_session.py::test_sequence_and_fan_out_order
+PASSED tests/unit/test_room_session.py::test_release_broadcasts_leave_to_remaining_only
+PASSED tests/unit/test_room_session.py::test_full_member_does_not_block_others
+PASSED tests/unit/test_room_session.py::test_release_of_unknown_member
+PASSED tests/unit/test_room_session.py::test_nicknames_sorted_case_insensitively
+PASSED tests/unit/test_room_session.py::test_token_bucket_burst_then_rate
+PASSED tests/unit/test_room_session.py::test_dedup_window_keeps_last_n
+PASSED tests/unit/test_static_security.py::test_no_dangerous_calls_or_modules
+PASSED tests/unit/test_static_security.py::test_defaults_are_loopback_and_have_no_fixed_port
+PASSED tests/unit/test_static_security.py::test_reserved_names_cover_the_obvious_impersonations
+203 passed, 1 warning in 23.98s

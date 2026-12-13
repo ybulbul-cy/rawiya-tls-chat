@@ -1,0 +1,62 @@
+{
+  "when_utc": "2026-12-12T12:23:10Z",
+  "host": {
+    "python": "3.13.18",
+    "kernel": "6.18.44-fc-v1607",
+    "cpus_total": 4,
+    "server_cpus_allowed": "0-1",
+    "server_max_address_space_bytes": "2147483648",
+    "mem_total_kb": 16473228
+  },
+  "load": {
+    "clients": 50,
+    "rate_msgs_per_s": 20.0,
+    "duration_s": 60.0,
+    "messages_sent": 1200,
+    "actual_send_seconds": 59.95,
+    "actual_rate_msgs_per_s": 20.02,
+    "deliveries_expected": 60000,
+    "deliveries_received": 60000,
+    "errors": [],
+    "connect_all_seconds": 0.125,
+    "latency_ms": {
+      "p50": 1.27,
+      "p95": 1.81,
+      "p99": 2.12,
+      "max": 4.07,
+      "mean": 1.25
+    },
+    "ack_latency_ms": {
+      "p50": 1.29,
+      "p95": 1.77
+    },
+    "server": {
+      "rss_kb_idle_before": 24456,
+      "rss_kb_peak_sampled": 40524,
+      "vm_hwm_kb": 40524,
+      "fds_before": 7,
+      "fds_with_clients": 57,
+      "fds_after_quit": 7,
+      "threads": 1
+    }
+  },
+  "reconnects": {
+    "cycles": 100,
+    "fds_before": 7,
+    "fds_after": 7,
+    "rss_kb_before": 41208,
+    "rss_kb_after": 48380,
+    "threads_after": 1
+  },
+  "server_exit_code": 0,
+  "server_log_lines": 0,
+  "checks": {
+    "NFR-01 p95 delivery <= 250 ms": "PASS",
+    "NFR-01 all deliveries received, no errors": "PASS",
+    "NFR-01 achieved rate >= 19.5 msg/s": "PASS",
+    "NFR-02 peak RSS <= 256 MB": "PASS",
+    "NFR-03 no leaked fds after 100 reconnects": "PASS",
+    "NFR-03 fds back to baseline after quit": "PASS",
+    "server exit code 0 on SIGINT": "PASS"
+  }
+}

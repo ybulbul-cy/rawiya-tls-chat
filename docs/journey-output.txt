@@ -1,0 +1,53 @@
+# rawiya 1.0.0: 3-client journey over TLS (synthetic, recorded by scripts/record_journey.py)
+# server: python -m rawiya.server --port auto --cert <lab>/server.crt --key <lab>/server.key
+# server exit code: 0
+
+== server stdout ==
+rawiya server listening on 127.0.0.1:<port> (TLS)
+rawiya server stopped
+
+== server stderr (JSON event log; no message text) ==
+{"ts":"2026-12-12T12:24:24.587Z","level":"info","event":"listening","host":"127.0.0.1","port":<port>,"tls":true}
+{"ts":"2026-12-12T12:24:24.665Z","level":"info","event":"connect","session":"YIcZ9Psn","peer":"127.0.0.1:35482"}
+{"ts":"2026-12-12T12:24:24.665Z","level":"info","event":"join","session":"YIcZ9Psn","nickname":"nadia_k7"}
+{"ts":"2026-12-12T12:24:24.744Z","level":"info","event":"connect","session":"ElNDdZ_a","peer":"127.0.0.1:35496"}
+{"ts":"2026-12-12T12:24:24.744Z","level":"info","event":"join","session":"ElNDdZ_a","nickname":"tariq_q2"}
+{"ts":"2026-12-12T12:24:24.825Z","level":"info","event":"connect","session":"Top6wlbH","peer":"127.0.0.1:35504"}
+{"ts":"2026-12-12T12:24:24.825Z","level":"info","event":"join","session":"Top6wlbH","nickname":"selma_x9"}
+{"ts":"2026-12-12T12:24:24.947Z","level":"info","event":"leave","session":"Top6wlbH"}
+{"ts":"2026-12-12T12:24:24.948Z","level":"info","event":"disconnect","session":"Top6wlbH","reason":"quit"}
+{"ts":"2026-12-12T12:24:24.967Z","level":"info","event":"leave","session":"ElNDdZ_a"}
+{"ts":"2026-12-12T12:24:24.968Z","level":"info","event":"disconnect","session":"ElNDdZ_a","reason":"quit"}
+{"ts":"2026-12-12T12:24:24.988Z","level":"info","event":"leave","session":"YIcZ9Psn"}
+{"ts":"2026-12-12T12:24:24.988Z","level":"info","event":"disconnect","session":"YIcZ9Psn","reason":"quit"}
+{"ts":"2026-12-12T12:24:25.219Z","level":"info","event":"shutdown_begin","connections":0}
+{"ts":"2026-12-12T12:24:25.219Z","level":"info","event":"shutdown_done","connections":0}
+
+== client nadia_k7 (exit 0) ==
+* connected as nadia_k7 over TLS; type /help for commands
+12:24 * nadia_k7 joined
+12:24 * tariq_q2 joined
+12:24 * selma_x9 joined
+12:24 nadia_k7: مرحبا بالجميع، هذه رسالة اختبار عربية
+12:24 selma_x9: /slash is sent as text
+12:24 * selma_x9 left
+12:24 * tariq_q2 left
+
+== client tariq_q2 (exit 0) ==
+* connected as tariq_q2 over TLS; type /help for commands
+12:24 * tariq_q2 joined
+12:24 * selma_x9 joined
+12:24 nadia_k7: مرحبا بالجميع، هذه رسالة اختبار عربية
+* online (3): nadia_k7, selma_x9, tariq_q2
+12:24 selma_x9: /slash is sent as text
+commands: /users  list who is online | /help  this help | /quit  leave the chat
+          start a line with // to send text that begins with /
+12:24 * selma_x9 left
+
+== client selma_x9 (exit 0) ==
+* connected as selma_x9 over TLS; type /help for commands
+12:24 * selma_x9 joined
+12:24 nadia_k7: مرحبا بالجميع، هذه رسالة اختبار عربية
+! not sent: text contains control or bidi-override characters
+! unknown command /whoami (type /help); nothing was sent
+12:24 selma_x9: /slash is sent as text

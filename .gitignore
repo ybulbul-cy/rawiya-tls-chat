@@ -1,0 +1,22 @@
+# keys and certificates never go into the repository
+*.key
+*.crt
+*.pem
+*.csr
+*.srl
+pki/
+lab-pki/
+.rawiya-lab/
+# Python build and test leftovers
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.env
