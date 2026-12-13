@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Terminal TLS chat over TCP with asyncio (LAB NOTEBOOK TCP Chat lab)"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "Proprietary - LAB NOTEBOOK coursework" }
+license = { text = "MIT" }
 dependencies = []
 
 [project.scripts]
